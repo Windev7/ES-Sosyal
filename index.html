@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES Sosyal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>ES Sosyal</h1>
+        <nav>
+            <a href="#feed">Paylaşımlar</a>
+            <a href="#upload">Paylaşım Yap</a>
+        </nav>
+    </header>
+
+    <!-- Ana İçerik Alanı -->
+    <div class="main-content">
+        <!-- Paylaşım Formu -->
+        <section id="upload">
+            <h2>Paylaşım Yap</h2>
+            <form id="uploadForm">
+                <label for="mediaFile">Fotoğraf ya da Video Yükleyin:</label>
+                <input type="file" id="mediaFile" accept="image/*, video/*" required>
+                <br>
+                <label for="caption">Açıklama:</label>
+                <textarea id="caption" placeholder="Açıklama yazın..." required></textarea>
+                <br>
+                <button type="submit">Paylaş</button>
+            </form>
+        </section>
+
+        <!-- Paylaşım Akışı -->
+        <section id="feed">
+            <h2>Paylaşımlar</h2>
+            <div id="posts"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
